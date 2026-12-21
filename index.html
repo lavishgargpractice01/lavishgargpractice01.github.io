@@ -101,31 +101,31 @@ footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justi
 @media(max-width:760px){.creative-grid{grid-template-columns:1fr 1fr}.cv-preview{align-items:flex-start;flex-direction:column}}
 @media(max-width:520px){.creative-grid{grid-template-columns:1fr}.hero-shortcuts{gap:14px}.hero-actions{align-items:stretch}.hero-actions .btn{flex:1}}
 
+
 /* OPTION 1 - DARK NAVY 3D FLOATING BACKGROUND */
 
 .hero {
   position: relative;
   isolation: isolate;
-}
-
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: -25px;
-  z-index: -1;
+  overflow: hidden;
   border-radius: 30px;
   background:
     radial-gradient(circle at 80% 20%,
       rgba(40, 120, 255, 0.35), transparent 30%),
     radial-gradient(circle at 15% 85%,
-      rgba(0, 180, 255, 0.18), transparent 35%),
+      rgba(0, 180, 255, 0.22), transparent 35%),
     linear-gradient(135deg, #061225, #0b1d3a 55%, #07152b);
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .hero::after {
   content: "";
   position: absolute;
-  z-index: -1;
+  z-index: 0;
   width: 260px;
   height: 260px;
   top: 5%;
@@ -134,26 +134,25 @@ footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justi
   background: radial-gradient(
     circle at 30% 25%,
     rgba(130, 200, 255, 0.8),
-    rgba(35, 105, 220, 0.35) 35%,
+    rgba(35, 105, 220, 0.35) 40%,
     rgba(10, 35, 85, 0.08) 70%
   );
   box-shadow:
     inset -20px -20px 45px rgba(0, 0, 0, 0.35),
-    0 0 65px rgba(35, 115, 255, 0.18);
-  filter: blur(1px);
-  opacity: 0.55;
+    0 0 65px rgba(35, 115, 255, 0.25);
   pointer-events: none;
   animation: floatingOrb 8s ease-in-out infinite;
 }
 
 @keyframes floatingOrb {
   0%, 100% {
-    transform: translate3d(0, 0, 0) rotate(0deg);
+    transform: translate(0, 0);
   }
   50% {
-    transform: translate3d(-25px, 25px, 0) rotate(12deg);
+    transform: translate(-25px, 25px);
   }
-}  
+}
+
 </style>
 </head>
 <body>
