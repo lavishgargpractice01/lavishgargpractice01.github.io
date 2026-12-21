@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Lavish Garg — Digital Marketing Professional specialising in paid advertising, B2B lead generation and campaign management.">
+<title>Lavish Garg | Digital Marketing Professional</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2d;--panel2:#172238;--text:#edf2fb;--muted:#aab6ca;--accent:#8be0c2;--line:rgba(255,255,255,.11);--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1b3150 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,16,32,.86);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.navin{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.02em}.brand span{color:var(--accent)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:650;font-size:14px}.btn.primary{background:var(--accent);color:#0b1720;border-color:var(--accent)}
+.hero{padding:94px 0 76px;display:grid;grid-template-columns:1.45fr .75fr;gap:50px;align-items:center}.eyebrow{color:var(--accent);font-size:13px;font-weight:750;letter-spacing:.14em;text-transform:uppercase}.hero h1{font-size:clamp(42px,6vw,70px);line-height:1.06;letter-spacing:-.055em;margin:16px 0 22px}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:18px;color:#c2ccdc;max-width:680px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.profilebox{background:linear-gradient(145deg,#1b2b43,#111a2b);border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:0 25px 80px #0004}.initials{width:112px;height:112px;border-radius:24px;object-fit:cover;display:block;margin-bottom:20px;border:2px solid rgba(139,224,194,.65)}.profilebox h2{margin:0;font-size:22px}.profilebox p{color:var(--muted);margin:4px 0 18px}.stat{border-top:1px solid var(--line);padding:13px 0;display:flex;justify-content:space-between;gap:10px;font-size:14px}.stat strong{color:var(--accent)}
+section{padding:70px 0;border-top:1px solid var(--line)}.sectionhead{max-width:700px;margin-bottom:30px}.kicker{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.sectionhead h2{font-size:clamp(30px,4vw,42px);line-height:1.15;letter-spacing:-.035em;margin:8px 0 12px}.sectionhead p,.muted{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:23px}.card h3{margin:7px 0 8px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.icon{font-size:23px}.taglist{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}.tag{font-size:13px;color:#d5e1ee;background:#1a2940;border:1px solid var(--line);padding:6px 11px;border-radius:999px}
+.timeline{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:25px 0;border-top:1px solid var(--line)}.date{color:var(--accent);font-size:13px;font-weight:700}.timeline h3{margin:0 0 4px}.timeline .company{color:var(--muted);font-size:14px;margin-bottom:12px}.timeline ul{padding-left:19px;color:#c4cedd;margin:0}.timeline li{margin:6px 0}
+.project{display:flex;flex-direction:column;min-height:250px}.project .label{color:var(--accent);font-size:12px;text-transform:uppercase;letter-spacing:.1em;font-weight:800}.project h3{font-size:21px}.project p{flex:1}.note{border:1px dashed #496078;border-radius:16px;padding:18px;color:var(--muted);font-size:14px;margin-top:18px}
+.contact{background:linear-gradient(120deg,#16283a,#121a2d);border:1px solid var(--line);border-radius:24px;padding:32px;display:flex;align-items:center;justify-content:space-between;gap:25px}.contact h2{font-size:30px;line-height:1.2;margin:5px 0}.contact p{color:var(--muted);margin:0}
+footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:65px 0}.grid{grid-template-columns:1fr 1fr}.timeline{grid-template-columns:1fr;gap:7px}.contact{align-items:flex-start;flex-direction:column}}
+@media(max-width:540px){.grid{grid-template-columns:1fr}.wrap{width:min(100% - 28px,var(--max))}.hero h1{font-size:44px}.profilebox{padding:22px}section{padding:54px 0}}
+
+/* Expanded portfolio sections inspired by the supplied reference screenshots */
+:root{--paper:#f4f5ff;--ink:#151b38;--violet:#4c46cf}
+.jump-section{background:var(--paper);color:var(--ink);padding:54px 0;border-radius:24px;margin:18px 0 0}
+.jump-section .kicker,.light-section .kicker{color:var(--violet)}
+.jump-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.jump-card{display:block;background:#fff;border:1px solid #e1e3f2;border-radius:17px;padding:18px;transition:transform .2s,box-shadow .2s}
+.jump-card:hover{transform:translateY(-3px);box-shadow:0 12px 30px #1c235012}
+.jump-card strong{display:block;font-size:16px;margin-bottom:4px}.jump-card span{color:#68708a;font-size:13px;display:block}
+.light-section{background:#f5f6ff;color:var(--ink);border-radius:24px;padding:66px 28px;margin:18px 0}
+.light-section .sectionhead p,.light-section .muted{color:#626b83}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.work-card{background:#fff;border:1px solid #e1e3f0;border-radius:18px;overflow:hidden;color:var(--ink)}
+.work-card .work-body{padding:22px}.work-card h3{font-size:20px;line-height:1.25;margin:8px 0}.work-card p{font-size:14px;color:#68708a;margin:0}
+.work-top{height:145px;padding:20px;display:flex;align-items:flex-end;background:linear-gradient(135deg,#22245f,#5754d7);color:white;font-weight:800;font-size:22px;letter-spacing:-.03em}
+.work-top.mint{background:linear-gradient(135deg,#d9f9ef,#a3e8d2);color:#183c39}
+.work-top.dark{background:linear-gradient(135deg,#11172d,#273b59)}
+.work-top.orange{background:linear-gradient(135deg,#ffe6c9,#f4b67b);color:#51331b}
+.meta{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#5552c7;font-weight:800}
+.metric-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.metric-pill{font-size:11px;border:1px solid #e1e3f0;border-radius:9px;padding:7px 9px;color:#59627a;background:#fafaff}
+.dashboard{background:#131747;color:white;border-radius:22px;padding:28px;margin-top:25px}
+.dash-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.dash-tab{background:transparent;color:#d9dcff;border:1px solid #555b9b;border-radius:999px;padding:9px 13px;font-size:12px;cursor:pointer}
+.dash-tab.active{background:#fff;color:#171a48;border-color:#fff}
+.dash-panel{background:#24285e;border:1px solid #454b87;border-radius:16px;padding:20px}
+.dash-panel h3{margin:0 0 7px;font-size:21px}.dash-panel p{color:#c4c9f0;font-size:13px;margin:0}
+.flowline{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:18px}
+.flowstep{background:#30366f;border:1px solid #515895;border-radius:12px;padding:14px;font-size:12px;color:#e7e9ff}
+.flowstep b{display:block;color:#9de9d1;font-size:19px;margin-bottom:5px}
+.road-divider{display:none;height:112px;margin:18px 0;border-radius:18px;overflow:hidden;position:relative;background:linear-gradient(180deg,#24277c 0%,#3535ad 66%,#141a3c 67%,#141a3c 100%)}
+.road-divider:before{content:"";position:absolute;left:0;right:0;bottom:24px;border-top:3px dashed #e9d88a}
+.road-label{position:absolute;left:24px;top:18px;color:#e7e8ff;font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+.car{position:absolute;bottom:28px;font-size:34px;filter:drop-shadow(0 4px 3px #0005)}
+.car.one{left:32%}.car.two{right:12%;font-size:28px}
+.code-panel{background:#10152e;color:#e6e9ff;border-radius:16px;padding:20px;overflow:auto;font:12px/1.8 ui-monospace,SFMono-Regular,Consolas,monospace}
+.code-panel .comment{color:#8fa1c9}.code-panel .key{color:#9de9d1}
+.about-split{display:grid;grid-template-columns:.8fr 1.2fr;gap:28px;align-items:center}
+.about-visual{min-height:290px;border-radius:20px;background:linear-gradient(145deg,#252a80,#4e4bd1);display:grid;place-items:center;color:#fff;text-align:center;padding:25px}
+.about-visual .big{font-size:76px;font-weight:900;letter-spacing:-.08em}.about-visual small{display:block;color:#d6d8ff;letter-spacing:.14em}
+.contact-band{background:linear-gradient(115deg,#3732b3,#181d60);color:#fff;border-radius:24px;padding:55px 25px;text-align:center}
+.contact-band h2{font-size:clamp(30px,4vw,46px);line-height:1.1;max-width:620px;margin:10px auto}
+.contact-band p{color:#d6d8ff}.contact-band .btn{margin:8px}.contact-band .btn.primary{background:#fff;color:#24236d;border-color:#fff}
+@media(max-width:800px){.jump-grid{grid-template-columns:1fr 1fr}.work-grid{grid-template-columns:1fr}.about-split{grid-template-columns:1fr}.flowline{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.jump-grid{grid-template-columns:1fr}.light-section{padding:48px 16px}.flowline{grid-template-columns:1fr}}
+
+
+/* Lavish Garg portfolio identity and interactive features */
+.brand{font-size:17px;letter-spacing:.035em}.brand span{display:none}
+.hero-actions{margin-top:26px}.hero-actions .btn{padding:13px 20px}
+.hero-shortcuts{display:flex;gap:22px;flex-wrap:wrap;margin-top:19px;font-size:13px;color:#b9c6dc}
+.hero-shortcuts a:hover{color:var(--accent)}
+.assistant-open{cursor:pointer;background:rgba(139,224,194,.12);color:var(--text)}
+.creative-section{padding:65px 0}
+.creative-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.creative-tile{min-height:245px;border-radius:20px;padding:22px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;border:1px solid var(--line)}
+.creative-tile small{font-size:10px;letter-spacing:.15em;text-transform:uppercase;font-weight:800;opacity:.8}
+.creative-tile h3{font-size:27px;line-height:1.05;max-width:260px;margin:15px 0}
+.creative-tile p{font-size:12px;opacity:.8;margin:0}
+.creative-tile .shape{position:absolute;width:150px;height:150px;border-radius:50%;right:-30px;top:28px;background:#ffffff22;filter:blur(1px)}
+.creative-tile.a{background:linear-gradient(135deg,#3430a4,#7869ec)}
+.creative-tile.b{background:linear-gradient(135deg,#b7f4df,#3b9d83);color:#10392f}
+.creative-tile.c{background:linear-gradient(135deg,#f8c78f,#e76e53);color:#422519}
+.creative-tile.d{background:linear-gradient(135deg,#17253c,#405d82)}
+.creative-tile.e{background:linear-gradient(135deg,#f4e7ff,#a88bdc);color:#2e1e4c}
+.creative-tile.f{background:linear-gradient(135deg,#e8f1ff,#82a7dc);color:#142849}
+.creative-tile .visual-word{font-size:clamp(24px,3vw,38px);font-weight:900;line-height:.98;letter-spacing:-.06em;position:relative;z-index:1}
+.cv-preview{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.cv-preview p{color:var(--muted);margin:5px 0 0;font-size:14px}
+.assistant-panel{position:fixed;right:22px;bottom:22px;width:min(370px,calc(100vw - 28px));z-index:50;background:#101a2d;border:1px solid #52627c;border-radius:20px;box-shadow:0 24px 80px #0009;display:none;overflow:hidden}
+.assistant-panel.open{display:block}
+.assistant-head{padding:15px 17px;background:#1b2a43;display:flex;justify-content:space-between;align-items:center}
+.assistant-head strong{font-size:14px}.assistant-head button{background:none;border:0;color:#fff;font-size:22px;cursor:pointer}
+.assistant-body{padding:15px}.assistant-intro{color:#aab6ca;font-size:12px;margin:0 0 12px}
+.assistant-questions{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.assistant-questions button{background:#1c2b43;border:1px solid #354761;color:#eaf0fb;border-radius:10px;padding:9px;text-align:left;font-size:12px;cursor:pointer}
+.assistant-answer{background:#17263d;border-radius:12px;padding:12px;margin-top:12px;color:#e7edf7;font-size:13px;min-height:58px}
+.assistant-foot{padding:0 15px 15px;color:#8292ab;font-size:10px}
+@media(max-width:760px){.creative-grid{grid-template-columns:1fr 1fr}.cv-preview{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.creative-grid{grid-template-columns:1fr}.hero-shortcuts{gap:14px}.hero-actions{align-items:stretch}.hero-actions .btn{flex:1}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap navin"><a class="brand" href="#home">LAVISH GARG</a><div class="navlinks"><a href="#about-me">About</a><a href="#gsa">Experience</a><a href="#work">Selected Work</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div><a class="btn" href="https://www.linkedin.com/in/lavish-garg-b2790336b/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></nav>
+<main id="home" class="wrap">
+<header class="hero">
+<div><div class="eyebrow">Digital Marketing Professional · India</div><h1>I turn digital campaigns into <em>meaningful growth.</em></h1><p class="lead">Hi, I’m Lavish Garg. I work across paid advertising and B2B lead generation, helping businesses reach relevant audiences through campaign planning, targeting and ongoing optimisation.</p><div class="actions hero-actions">
+<a class="btn primary" href="#work">See my work ↓</a>
+<a class="btn" href="#cv-preview">View my CV</a>
+<button class="btn assistant-open" type="button">Ask my assistant</button>
+</div>
+<div class="hero-shortcuts">
+<a href="https://www.linkedin.com/in/lavish-garg-b2790336b/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+<a href="#github-link" title="Add your GitHub profile URL">GitHub ↗</a>
+<a href="#dashboards">Interactive campaign framework ↓</a>
+</div></div>
+<aside class="profilebox"><img class="initials" src="data:image/webp;base64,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" alt="Professional photograph of Lavish Garg"><h2>Lavish Garg</h2><p>Junior Executive – Digital Marketing</p><div class="stat"><span>Industry</span><strong>B2B · Automotive</strong></div><div class="stat"><span>Experience</span><strong>1 year</strong></div><div class="stat"><span>Education</span><strong>BBA · Digital Marketing</strong></div></aside>
+</header>
+
+<section class="jump-section" id="explore">
+  <div class="wrap">
+    <div class="sectionhead"><div class="kicker">Explore my portfolio</div><h2>Where to go next</h2><p>Explore my experience, campaign work, marketing skills and professional background.</p></div>
+    <div class="jump-grid">
+      <a class="jump-card" href="#work"><strong>Marketing projects ↗</strong><span>Selected campaign work and practical marketing activities.</span></a>
+      <a class="jump-card" href="#dashboards"><strong>Campaign framework ↗</strong><span>How I approach planning, targeting and optimisation.</span></a>
+      <a class="jump-card" href="#gsa"><strong>GSA Industries ↗</strong><span>My professional experience in B2B automotive marketing.</span></a>
+      <a class="jump-card" href="#workflow"><strong>My workflow ↗</strong><span>A clear view of my campaign execution process.</span></a>
+      <a class="jump-card" href="#about-me"><strong>About me ↗</strong><span>Education, professional interests and background.</span></a>
+      <a class="jump-card" href="#contact"><strong>Get in touch ↗</strong><span>Connect with me by email or LinkedIn.</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="light-section" id="work">
+  <div class="sectionhead"><div class="kicker">Selected marketing work</div><h2>Work focused on reaching the <span style="color:#4c46cf">right audience.</span></h2><p>Examples of the work areas I have contributed to. These are responsibility-based case studies, not claims of independently verified campaign results.</p></div>
+  <div class="work-grid">
+    <article class="work-card"><div class="work-top">B2B audience strategy</div><div class="work-body"><div class="meta">LinkedIn advertising · GSA Industries</div><h3>Reaching relevant business decision-makers</h3><p>Supported audience research and targeting for business roles connected to procurement, purchasing, sourcing, supply chain, manufacturing and operations.</p><div class="metric-row"><span class="metric-pill">Professional targeting</span><span class="metric-pill">Industry research</span><span class="metric-pill">B2B</span></div></div></article>
+    <article class="work-card"><div class="work-top mint">Paid social campaigns</div><div class="work-body"><div class="meta">Meta Ads · Campaign execution</div><h3>Campaign setup and audience selection</h3><p>Contributed to Meta campaign activities, including setup, audience selection, campaign monitoring and ongoing optimisation in line with business objectives.</p><div class="metric-row"><span class="metric-pill">Meta Ads</span><span class="metric-pill">Campaign setup</span><span class="metric-pill">Monitoring</span></div></div></article>
+    <article class="work-card"><div class="work-top dark">Search & digital presence</div><div class="work-body"><div class="meta">Google Ads · SEO · WordPress</div><h3>Supporting a stronger digital presence</h3><p>Skills and practical capabilities across paid search, website content management and search engine optimisation.</p><div class="metric-row"><span class="metric-pill">Google Ads</span><span class="metric-pill">SEO</span><span class="metric-pill">WordPress</span></div></div></article>
+    <article class="work-card"><div class="work-top orange">Creative & communication</div><div class="work-body"><div class="meta">Canva · Marketing communication</div><h3>Clear, audience-focused communication</h3><p>Use of Canva and marketing communication principles to support clear visual content and campaign messaging.</p><div class="metric-row"><span class="metric-pill">Canva</span><span class="metric-pill">Creative support</span><span class="metric-pill">Messaging</span></div></div></article>
+  </div>
+  <div class="note"><strong>Confidentiality:</strong> GSA Industries is named, but internal campaign budgets, customer/prospect details, private screenshots, proprietary strategies and unapproved performance figures are not disclosed.</div>
+</section>
+
+
+<section class="light-section" id="gsa">
+  <div class="sectionhead"><div class="kicker">Professional experience · GSA Industries</div><h2>Digital marketing for a <span style="color:#4c46cf">B2B automotive business.</span></h2><p>Junior Executive – Digital Marketing · 1 year of experience</p></div>
+  <div class="work-grid">
+    <article class="work-card"><div class="work-top">B2B audience research</div><div class="work-body"><div class="meta">LinkedIn Ads</div><h3>Finding relevant business audiences</h3><p>Researching professional roles and industry segments connected to procurement, purchase, sourcing, vendor development, supply chain, manufacturing and operations.</p><div class="metric-row"><span class="metric-pill">Role targeting</span><span class="metric-pill">Industry research</span><span class="metric-pill">B2B</span></div></div></article>
+    <article class="work-card"><div class="work-top mint">Paid campaign support</div><div class="work-body"><div class="meta">Meta & LinkedIn</div><h3>Supporting campaign execution</h3><p>Assisting with campaign setup, audience selection, monitoring and optimisation to support business lead-generation objectives.</p><div class="metric-row"><span class="metric-pill">Campaign setup</span><span class="metric-pill">Audience selection</span><span class="metric-pill">Monitoring</span></div></div></article>
+    <article class="work-card"><div class="work-top dark">Lead generation</div><div class="work-body"><div class="meta">B2B marketing</div><h3>Supporting business enquiries</h3><p>Contributing to digital activities intended to connect the business with relevant potential customers and decision-makers.</p><div class="metric-row"><span class="metric-pill">Lead generation</span><span class="metric-pill">Business audience</span></div></div></article>
+    <article class="work-card"><div class="work-top orange">Marketing coordination</div><div class="work-body"><div class="meta">Digital execution</div><h3>Organised campaign activities</h3><p>Working across digital marketing tasks and coordinating campaign-related execution while keeping internal company information confidential.</p><div class="metric-row"><span class="metric-pill">Execution</span><span class="metric-pill">Coordination</span></div></div></article>
+  </div>
+  <div class="note"><strong>Confidentiality:</strong> GSA Industries is identified by name, but client lists, internal figures, advertising budgets, private screenshots and confidential campaign data are not published.</div>
+</section>
+
+<section class="light-section" id="workflow">
+  <div class="sectionhead"><div class="kicker">My workflow</div><h2>A clear process from <span style="color:#4c46cf">brief to optimisation.</span></h2><p>This is a general description of my marketing workflow, not a disclosure of GSA Industries' internal processes.</p></div>
+  <div class="flowline">
+    <div class="flowstep"><b>01</b><strong>Understand</strong><br>Clarify the business goal, product and intended outcome.</div>
+    <div class="flowstep"><b>02</b><strong>Research</strong><br>Identify relevant industries, roles, audiences and platforms.</div>
+    <div class="flowstep"><b>03</b><strong>Set up</strong><br>Prepare campaign structure, audience settings, creative and messaging.</div>
+    <div class="flowstep"><b>04</b><strong>Monitor</strong><br>Review available insights and check campaign activity.</div>
+    <div class="flowstep"><b>05</b><strong>Optimise</strong><br>Identify practical improvements based on campaign observations.</div>
+    <div class="flowstep"><b>06</b><strong>Report</strong><br>Summarise work and communicate findings without exposing private data.</div>
+  </div>
+  <div class="code-panel" style="margin-top:18px"><span class="comment"># My digital marketing workflow</span><br><span class="key">goal</span> = understand_business_objective()<br><span class="key">audience</span> = research_relevant_audience(goal)<br><span class="key">campaign</span> = prepare_campaign(platform, audience)<br><span class="key">results_review</span> = monitor_and_review(campaign)<br><span class="key">next_steps</span> = identify_optimisation_opportunities(results_review)</div>
+</section>
+
+<div class="dashboard" id="dashboards">
+  <div class="kicker" style="color:#a9b8ff">Campaign framework</div>
+  <h2 style="font-size:clamp(29px,4vw,42px);line-height:1.12;margin:8px 0">A structured approach to <span style="color:#9de9d1">campaign execution.</span></h2>
+  <p style="color:#c4c9f0;max-width:650px;font-size:14px">Explore the key stages I consider when supporting paid advertising and B2B lead generation. This is a process overview, not a live reporting dashboard or actual campaign data.</p>
+  <div class="dash-tabs" role="tablist" aria-label="Campaign stages">
+    <button class="dash-tab active" data-panel="plan" type="button">Campaign planning</button>
+    <button class="dash-tab" data-panel="audience" type="button">Audience targeting</button>
+    <button class="dash-tab" data-panel="launch" type="button">Campaign execution</button>
+    <button class="dash-tab" data-panel="review" type="button">Review & optimise</button>
+  </div>
+  <div class="dash-panel" id="dash-content" aria-live="polite">
+    <h3>01 · Campaign planning</h3><p>Understand the business objective, define the intended audience and align the campaign structure with the desired outcome.</p>
+    <div class="flowline"><div class="flowstep"><b>01</b>Business objective</div><div class="flowstep"><b>02</b>Platform selection</div><div class="flowstep"><b>03</b>Campaign structure</div><div class="flowstep"><b>04</b>Launch preparation</div></div>
+  </div>
+</div>
+
+
+    <div><div class="kicker">About me</div><h2 style="font-size:clamp(30px,4vw,42px);line-height:1.12;margin:9px 0 14px">Curious about how the right message reaches the right people.</h2><p class="muted">I’m Lavish Garg, a Digital Marketing Professional based in Punjab, India. I have completed my BBA in Digital Marketing from Chitkara University and have one year of professional experience at GSA Industries as a Junior Executive – Digital Marketing.</p><p class="muted">My interests include paid advertising, B2B lead generation, campaign planning, audience targeting and building a stronger digital presence for businesses.</p><div class="taglist"><span class="tag">English</span><span class="tag">Hindi</span><span class="tag">Punjabi</span><span class="tag">Paid advertising</span><span class="tag">B2B marketing</span></div></div>
+  </div>
+</section>
+
+
+
+
+
+
+<section id="skills"><div class="sectionhead"><div class="kicker">Tools & capabilities</div><h2>My digital marketing toolkit.</h2><p>Core platforms and skills used across my digital marketing work.</p></div><div class="grid"><article class="card"><h3>Paid advertising</h3><div class="taglist"><span class="tag">Meta Ads</span><span class="tag">Google Ads</span><span class="tag">LinkedIn Ads</span><span class="tag">Campaign management</span></div></article><article class="card"><h3>Marketing execution</h3><div class="taglist"><span class="tag">B2B lead generation</span><span class="tag">Audience targeting</span><span class="tag">Campaign planning</span><span class="tag">Social media</span></div></article><article class="card"><h3>Digital tools</h3><div class="taglist"><span class="tag">Canva</span><span class="tag">WordPress</span><span class="tag">SEO</span><span class="tag">Microsoft Excel</span></div></article></div></section>
+
+<section class="creative-section" id="creative-work">
+  <div class="sectionhead"><div class="kicker">Creative direction</div><h2>Ideas deserve <span style="color:#8be0c2">good creative.</span></h2><p>A few original visual concept explorations for digital marketing. These are portfolio design concepts—not claimed client campaigns or published GSA advertisements.</p></div>
+  <div class="creative-grid">
+    <article class="creative-tile a"><small>Concept 01 · B2B</small><div class="shape"></div><div class="visual-word">REACH<br>THE RIGHT<br>PEOPLE.</div><p>Audience-first campaign concept</p></article>
+    <article class="creative-tile b"><small>Concept 02 · Performance</small><div class="shape"></div><div class="visual-word">MAKE<br>EVERY<br>CLICK COUNT.</div><p>Paid media creative direction</p></article>
+    <article class="creative-tile c"><small>Concept 03 · Brand</small><div class="shape"></div><div class="visual-word">BUILT FOR<br>BUSINESS<br>GROWTH.</div><p>Industrial brand communication</p></article>
+    <article class="creative-tile d"><small>Concept 04 · Lead generation</small><div class="shape"></div><div class="visual-word">FROM<br>INTEREST<br>TO INQUIRY.</div><p>Lead-generation message concept</p></article>
+    <article class="creative-tile e"><small>Concept 05 · Social</small><div class="shape"></div><div class="visual-word">SCROLL.<br>STOP.<br>CONNECT.</div><p>Social content concept</p></article>
+    <article class="creative-tile f"><small>Concept 06 · Search</small><div class="shape"></div><div class="visual-word">BE THERE<br>WHEN THEY<br>SEARCH.</div><p>Search visibility concept</p></article>
+  </div>
+</section>
+<section id="github-link"><div class="sectionhead"><div class="kicker">Code & project links</div><p>Your GitHub profile link can be connected here once you share your username or profile URL.</p></div></section>
+<section id="cv-preview">
+  <div class="sectionhead"><div class="kicker">Curriculum vitae</div><h2>A closer look at my professional profile.</h2><p>The CV will be added as a downloadable and viewable document in the next stage, after we finish the portfolio.</p></div>
+  <div class="cv-preview"><div><strong>Lavish Garg · Digital Marketing Professional</strong><p>Education, professional experience, skills and selected marketing work.</p></div><span class="tag">CV preparation: upcoming</span></div>
+</section>
+
+<section id="contact"><div class="contact-band"><div class="kicker" style="color:#c4c6ff">Contact</div><h2>Have a marketing goal to work towards?</h2><p>Let’s connect and discuss digital marketing opportunities.</p><a class="btn primary" href="mailto:Lavishgargpractice01@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/lavish-garg-b2790336b/" target="_blank" rel="noreferrer">LinkedIn ↗</a><p style="font-size:12px;margin-top:15px">Lavishgargpractice01@gmail.com</p></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Lavish Garg · Digital Marketing Professional</span><span>Built to present work clearly and responsibly.</span></div></footer>
+
+<script>
+(function(){
+ const content=document.getElementById('dash-content');
+ const data={
+ plan:{title:'01 · Campaign planning',desc:'Understand the business objective, define the intended audience and align the campaign structure with the desired outcome.',steps:['Business objective','Platform selection','Campaign structure','Launch preparation']},
+ audience:{title:'02 · Audience targeting',desc:'Research relevant industries, job functions and professional audience segments before building the targeting approach.',steps:['Industry research','Role selection','Audience relevance','Targeting setup']},
+ launch:{title:'03 · Campaign execution',desc:'Prepare campaign assets and settings, check the setup and support a considered launch across the selected advertising platform.',steps:['Creative & copy','Campaign settings','Quality checks','Campaign launch']},
+ review:{title:'04 · Review & optimise',desc:'Monitor available campaign insights, review audience relevance and identify practical opportunities to improve execution.',steps:['Monitor activity','Review insights','Find improvements','Optimise responsibly']}
+ };
+ document.querySelectorAll('.dash-tab').forEach(btn=>btn.addEventListener('click',()=>{
+   document.querySelectorAll('.dash-tab').forEach(b=>b.classList.toggle('active',b===btn));
+   const d=data[btn.dataset.panel];
+   content.innerHTML='<h3>'+d.title+'</h3><p>'+d.desc+'</p><div class="flowline">'+d.steps.map((s,i)=>'<div class="flowstep"><b>0'+(i+1)+'</b>'+s+'</div>').join('')+'</div>';
+ }));
+})();
+</script>
+
+
+<div class="assistant-panel" id="portfolio-assistant" role="dialog" aria-label="Ask my portfolio assistant">
+  <div class="assistant-head"><strong>Lavish's Portfolio Assistant</strong><button type="button" id="assistant-close" aria-label="Close assistant">×</button></div>
+  <div class="assistant-body"><p class="assistant-intro">Choose a question to learn more about Lavish's professional profile.</p>
+    <div class="assistant-questions">
+      <button data-answer="Lavish Garg is a Digital Marketing Professional and Junior Executive – Digital Marketing at GSA Industries, with one year of experience.">Tell me about Lavish</button>
+      <button data-answer="His core areas include Meta Ads, Google Ads, LinkedIn Ads, B2B lead generation, audience targeting, SEO, WordPress and Canva.">What are his skills?</button>
+      <button data-answer="Lavish has completed a BBA in Digital Marketing from Chitkara University, Punjab, with 85%+ marks.">What is his education?</button>
+      <button data-answer="At GSA Industries, he supports B2B lead generation, LinkedIn and Meta campaigns, professional audience research, targeting and campaign monitoring. Confidential company data is not shared here.">What does he do at GSA?</button>
+      <button data-answer="You can contact Lavish at Lavishgargpractice01@gmail.com or connect on LinkedIn: linkedin.com/in/lavish-garg-b2790336b/.">How can I contact him?</button>
+      <button data-answer="He is interested in digital marketing opportunities involving paid advertising, campaign management and B2B lead generation.">What opportunities interest him?</button>
+    </div>
+    <div class="assistant-answer" id="assistant-answer" aria-live="polite">Hi! I'm here to answer questions about Lavish's portfolio.</div>
+  </div>
+  <div class="assistant-foot">Answers are based on the information published in this portfolio.</div>
+</div>
+<script>
+(function(){
+ const panel=document.getElementById('portfolio-assistant');
+ document.querySelectorAll('.assistant-open').forEach(b=>b.addEventListener('click',()=>panel.classList.add('open')));
+ document.getElementById('assistant-close').addEventListener('click',()=>panel.classList.remove('open'));
+ document.querySelectorAll('.assistant-questions button').forEach(b=>b.addEventListener('click',()=>{
+  document.getElementById('assistant-answer').textContent=b.dataset.answer;
+ }));
+})();
+</script>
+
+</body></html>
